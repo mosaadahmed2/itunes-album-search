@@ -1,32 +1,35 @@
 .header {
-    height: 52px;
+    height: 60px;
     background-color: #007a78;
     display: flex;
     justify-content: center;
     align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
   }
   
-  .main-content {
+.main-content {
     background-color: #ffffff;
     min-height: calc(100vh - 52px);
     padding-top: 20px;
   }
   
-  h2 {
+h2 {
     text-align: center;
-    font-size: 16px;
     color: #333;
-    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
   }
   
-  .divider {
-    width: 65%;
+.divider {
+    width: 70%;
     height: 1px;
     background-color: #007a78;
-    margin: 14px auto 0;
+    margin: 15px auto 25px auto;
   }
   
-  .loading,
+.loading,
   .empty {
     text-align: center;
     margin-top: 20px;
