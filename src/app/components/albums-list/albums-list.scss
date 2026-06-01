@@ -1,0 +1,27 @@
+.album-grid {
+    width: 85%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 24px;
+  }
+  
+  .album-card {
+    text-align: center;
+  }
+  
+  .album-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 6px;
+    object-fit: cover;
+  }
+  
+  .album-card p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #0f1419;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }

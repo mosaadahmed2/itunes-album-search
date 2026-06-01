@@ -1,0 +1,23 @@
+<header class="header">
+  <app-search-bar (searchArtist)="searchAlbums($event)"></app-search-bar>
+</header>
+
+<main class="main-content">
+  <h2 *ngIf="!hasSearched">
+    Search Albums by ArtistName:
+  </h2>
+
+  <h2 *ngIf="hasSearched">
+    {{ albums.length }} results for '{{ searchedArtist }}'
+  </h2>
+
+  <div class="divider"></div>
+
+  <p class="loading" *ngIf="loading">Loading albums...</p>
+
+  <p class="empty" *ngIf="hasSearched && !loading && albums.length === 0">
+    No albums found.
+  </p>
+
+  <app-album-list [albums]="albums"></app-album-list>
+</main>
